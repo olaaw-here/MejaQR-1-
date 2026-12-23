@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;600;700&amp;display=swap" rel="stylesheet"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-container": "#f9eada", "inverse-primary": "#ffb59c", "on-error-container": "#93000a", "error": "#ba1a1a", "surface-variant": "#f8ddcf", "on-tertiary": "#ffffff", "on-primary-container": "#ffe7e0", "surface-container-low": "#fff1ea", "secondary": "#6b5c4e", "error-container": "#ffdad6", "surface-tint": "#a43d13", "on-secondary": "#ffffff", "surface-container": "#ffeade", "tertiary": "#5b5145", "surface": "#fff8f5", "primary": "#933207", "on-surface-variant": "#57423b", "outline-variant": "#dec0b7", "tertiary-container": "#74695c", "tertiary-fixed": "#efe0d0", "outline": "#8b7269", "surface-bright": "#fff8f5", "secondary-container": "#f4dfcd", "on-background": "#261910", "primary-fixed-dim": "#ffb59c", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#822800", "secondary-fixed-dim": "#d7c3b2", "on-secondary-fixed": "#24190f", "primary-fixed": "#ffdbcf", "on-tertiary-fixed-variant": "#4f453a", "on-primary-fixed": "#380c00", "on-secondary-container": "#716254", "on-surface": "#261910", "background": "#fff8f5", "on-secondary-fixed-variant": "#524438", "surface-container-high": "#fee3d4", "inverse-on-surface": "#ffede4", "on-tertiary-fixed": "#221a11", "surface-container-highest": "#f8ddcf", "inverse-surface": "#3d2d23", "on-primary": "#ffffff", "tertiary-fixed-dim": "#d3c4b5", "surface-dim": "#efd5c6", "primary-container": "#b4491f", "secondary-fixed": "#f4dfcd", "on-error": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "gutter": "1rem", "margin": "1.25rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "space-xl": "2rem" }, fontFamily: { "body-sm": ["DM Sans"], "label-caps": ["DM Sans"], "display-table": ["Newsreader"], "price-lg": ["DM Sans"], "price-md": ["DM Sans"], "headline-md": ["Newsreader"], "body-lg": ["DM Sans"], "body-md": ["DM Sans"], "headline-lg": ["Newsreader"], "label-button": ["DM Sans"], "headline-sm": ["Newsreader"] }, fontSize: { "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "label-caps": ["11px", { lineHeight: "14px", letterSpacing: "0.08em", fontWeight: "600" }], "display-table": ["30px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "600" }], "price-lg": ["16px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "700" }], "price-md": ["14px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "700" }], "headline-md": ["19px", { lineHeight: "24px", fontWeight: "600" }], "body-lg": ["15px", { lineHeight: "22px", fontWeight: "400" }], "body-md": ["13px", { lineHeight: "18px", fontWeight: "400" }], "headline-lg": ["24px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-button": ["14px", { lineHeight: "18px", fontWeight: "600" }], "headline-sm": ["16px", { lineHeight: "22px", fontWeight: "600" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;background-color:#fff8f5;color:#261910;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-surface-container selection:text-primary" style="background-color: #F6F0E6; color: #2B1D14; font-family: 'DM Sans', sans-serif;"><header class="fixed top-0 w-full z-50 pt-safe" style="background-color: #F6F0E6; border-bottom: 1px solid #E5DACB;"><div class="max-w-[440px] mx-auto px-4 h-14 flex items-center justify-between"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded-full flex items-center justify-center shrink-0" style="background-color: #2B1D14;"><span class="material-symbols-outlined text-[15px]" style="color: #F6F0E6;">coffee</span></div><span class="text-[18px] font-semibold tracking-tight leading-none" style="font-family: 'Fraunces', serif; color: #2B1D14;">Kopi Senja</span></div><div class="flex items-center gap-2"><div class="px-2.5 py-1 rounded-full text-[11px] font-medium tracking-wide uppercase flex items-center gap-1.5" style="border: 1px solid #E5DACB; background-color: #FFFBF4; color: #2B1D14;"><span class="w-1.5 h-1.5 rounded-full" style="background-color: #B4491F;"></span>Meja 07</div></div></div></header><main class="flex flex-col relative w-full max-w-[440px] mx-auto px-4 pt-16 pb-28" style="background-color: #F6F0E6;"><div class="flex flex-col w-full pb-8">
+<!-- Back Action Breadcrumb -->
+<div class="flex items-center justify-between mb-4">
+<a class="inline-flex items-center gap-1.5 text-secondary hover:text-on-surface transition-colors py-1" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span class="font-body-md text-body-md font-medium">Menu Utama</span>
+</a>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Tiket Digital</span>
+</div>
+<!-- Interactive Prototype State Switcher -->
+<div class="bg-surface-container-high p-1 rounded-xl flex items-center mb-5" role="tablist">
+<button aria-selected="true" class="flex-1 py-2 px-2.5 rounded-lg font-body-sm text-body-sm font-semibold transition-all duration-200 bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center gap-1.5" id="tab-state-1" onclick="switchState(1)" role="tab">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+      1. Diracik
+    </button>
+<button aria-selected="false" class="flex-1 py-2 px-2.5 rounded-lg font-body-sm text-body-sm font-medium transition-all duration-200 text-secondary hover:text-on-surface flex items-center justify-center gap-1.5" id="tab-state-2" onclick="switchState(2)" role="tab">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+      2. Siap Diambil
+    </button>
+</div>
+<!-- STATE 1: Sedang Disiapkan -->
+<div class="flex flex-col gap-4 transition-opacity duration-300" id="view-state-1">
+<!-- Focal Receipt Card -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col items-center text-center relative overflow-hidden">
+<!-- Ambient watermarked badge -->
+<div class="w-full flex justify-between items-center mb-3">
+<span class="font-label-caps text-label-caps tracking-wider uppercase text-secondary bg-surface-container-low px-2.5 py-1 rounded-full">
+          No. Antrean Meja 07
+        </span>
+<span class="flex items-center gap-1 font-body-sm text-body-sm text-primary font-medium">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+          5–10 mnt
+        </span>
+</div>
+<!-- Queue Display -->
+<div class="py-2">
+<span class="font-display-table text-[52px] leading-none text-on-surface tracking-tight" style="font-family: 'Fraunces', serif;">
+          A-023
+        </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-2 mb-1" style="font-family: 'Fraunces', serif;">
+        Pesanan Diterima Barista
+      </h2>
+<p class="font-body-md text-body-md text-secondary max-w-[280px]">
+        Sedang menyiapkan racikan kopi dan kudapan hangat untuk Meja 07.
+      </p>
+<!-- Timestamp Strip -->
+<div class="mt-4 pt-3.5 w-full bg-surface-container-low rounded-lg px-3 py-2 flex items-center justify-between text-secondary font-body-sm text-body-sm">
+<span>Waktu pesan: 15.42 WIB</span>
+<span class="font-medium text-on-surface">Kasir: Bar 1</span>
+</div>
+</div>
+<!-- Stepper Timeline Card -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Perjalanan Seduhan</span>
+<span class="font-body-sm text-body-sm font-semibold text-primary">Langkah 2 dari 3</span>
+</div>
+<div class="relative pl-7 flex flex-col gap-6">
+<!-- Connecting Line Track -->
+<div class="absolute left-[11px] top-3 bottom-3 w-[2px] bg-surface-container-highest"></div>
+<div class="absolute left-[11px] top-3 h-[48px] w-[2px] bg-primary transition-all duration-500"></div>
+<!-- Step 1: Completed -->
+<div class="relative flex items-start justify-between">
+<div class="absolute -left-7 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 z-10">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Pesanan Diterima</span>
+<span class="font-body-sm text-body-sm text-secondary">Tiket order masuk ke sistem kasir</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary tabular-nums">15.42</span>
+</div>
+<!-- Step 2: Active / In Progress -->
+<div class="relative flex items-start justify-between">
+<div class="absolute -left-7 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 z-10 ring-4 ring-primary-fixed">
+<span class="w-2 h-2 rounded-full bg-surface-container-lowest animate-ping"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-primary">Sedang Diracik</span>
+<span class="font-body-sm text-body-sm text-secondary">Espresso diseduh &amp; pisang digoreng</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary font-semibold bg-surface-container px-2 py-0.5 rounded">Proses</span>
+</div>
+<!-- Step 3: Upcoming -->
+<div class="relative flex items-start justify-between opacity-50">
+<div class="absolute -left-7 w-6 h-6 rounded-full bg-surface-container-highest text-secondary flex items-center justify-center shrink-0 z-10">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-medium text-on-surface">Siap Diambil di Counter</span>
+<span class="font-body-sm text-body-sm text-secondary">Tunggu nomor antrean dipanggil</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">—</span>
+</div>
+</div>
+</div>
+</div>
+<!-- STATE 2: Siap Diambil (Hidden by default, toggled via JS) -->
+<div class="hidden flex flex-col gap-4 transition-opacity duration-300" id="view-state-2">
+<!-- Sienna Announcement Banner -->
+<div class="bg-primary text-on-primary rounded-xl p-5 shadow-sm flex items-start gap-3.5 relative overflow-hidden">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">notifications_active</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-semibold tracking-tight" style="font-family: 'Fraunces', serif;">
+          Pesananmu siap! Ambil di counter.
+        </span>
+<p class="font-body-md text-body-md text-on-primary-container mt-1">
+          Tunjukkan nomor antrean <span class="font-bold underline decoration-1 underline-offset-2">A-023</span> kepada barista di meja pick-up.
+        </p>
+</div>
+</div>
+<!-- Ready Number Showcase -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col items-center text-center">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps tracking-wider uppercase mb-2">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+        Siap Diambil
+      </div>
+<div class="py-1">
+<span class="font-display-table text-[56px] leading-none text-primary tracking-tight font-semibold" style="font-family: 'Fraunces', serif;">
+          A-023
+        </span>
+</div>
+<p class="font-body-md text-body-md text-secondary mt-2">
+        Silakan membawa struk digital ini ke counter pengambilan utama.
+      </p>
+</div>
+<!-- Stepper Timeline All Done -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Perjalanan Seduhan</span>
+<span class="font-body-sm text-body-sm font-semibold text-primary">Selesai disiapkan</span>
+</div>
+<div class="relative pl-7 flex flex-col gap-6">
+<!-- Connecting Line Full -->
+<div class="absolute left-[11px] top-3 bottom-3 w-[2px] bg-primary"></div>
+<!-- Step 1 -->
+<div class="relative flex items-start justify-between">
+<div class="absolute -left-7 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 z-10">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Pesanan Diterima</span>
+<span class="font-body-sm text-body-sm text-secondary">15.42 WIB</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-primary">task_alt</span>
+</div>
+<!-- Step 2 -->
+<div class="relative flex items-start justify-between">
+<div class="absolute -left-7 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 z-10">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Selesai Diracik</span>
+<span class="font-body-sm text-body-sm text-secondary">15.49 WIB</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-primary">task_alt</span>
+</div>
+<!-- Step 3 -->
+<div class="relative flex items-start justify-between">
+<div class="absolute -left-7 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 z-10 ring-4 ring-primary-fixed">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'wght' 700;">storefront</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-primary">Siap Di Counter Kasir</span>
+<span class="font-body-sm text-body-sm text-secondary">Menunggu penjemputan</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-primary bg-primary px-2 py-0.5 rounded">Ambil</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Collapsible Order Summary Accordion -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm mt-4 overflow-hidden">
+<button aria-expanded="true" class="w-full p-4 flex items-center justify-between text-left focus:outline-none" id="accordion-trigger" onclick="toggleAccordion()">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-primary">receipt_long</span>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">Ringkasan Pesanan</span>
+<span class="font-body-sm text-body-sm text-secondary">2 Menu • Meja 07</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-price-md text-price-md text-primary">Rp 45.000</span>
+<span class="material-symbols-outlined text-[20px] text-secondary transition-transform duration-200 rotate-180" id="accordion-chevron">expand_more</span>
+</div>
+</button>
+<div class="px-4 pb-4 flex flex-col gap-3" id="accordion-content">
+<!-- Item 1 -->
+<div class="pt-3 flex items-start justify-between bg-surface-container-low p-3 rounded-lg">
+<div class="flex flex-col gap-0.5 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md font-semibold text-on-surface">1x Kopi Susu Gula Aren</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Dingin • Normal Sugar • Extra Shot</span>
+</div>
+<span class="font-price-md text-price-md text-on-surface whitespace-nowrap">Rp 27.000</span>
+</div>
+<!-- Item 2 -->
+<div class="flex items-start justify-between bg-surface-container-low p-3 rounded-lg">
+<div class="flex flex-col gap-0.5 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md font-semibold text-on-surface">1x Pisang Goreng Keju</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Porsi Reguler • Keju Ekstra</span>
+</div>
+<span class="font-price-md text-price-md text-on-surface whitespace-nowrap">Rp 18.000</span>
+</div>
+<!-- Price Breakdown -->
+<div class="bg-surface-container-low/50 p-3 rounded-lg flex flex-col gap-1.5 font-body-sm text-body-sm mt-1">
+<div class="flex justify-between text-secondary">
+<span>Subtotal</span>
+<span class="tabular-nums">Rp 45.000</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>Pajak Restoran PB1 (10%)</span>
+<span class="text-[11px] uppercase tracking-wider font-medium text-secondary">Termasuk</span>
+</div>
+<div class="h-[1px] bg-outline-variant/30 my-1"></div>
+<div class="flex justify-between font-semibold text-body-md text-on-surface">
+<span>Total Tagihan</span>
+<span class="font-price-md text-price-md text-primary">Rp 45.000</span>
+</div>
+</div>
+<!-- Payment Status Note -->
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0">point_of_sale</span>
+<span>Pembayaran di Kasir saat pengambilan (Tunai / QRIS).</span>
+</div>
+</div>
+</div>
+<!-- Calm Editorial Footer & Additional Actions -->
+<div class="mt-6 flex flex-col items-center text-center gap-3">
+<p class="font-body-sm text-body-sm text-secondary max-w-[320px] leading-relaxed">
+      Butuh bantuan atau ingin menambah pesanan? Panggil staf atau pesan kembali langsung dari Meja 07.
+    </p>
+<div class="w-full flex flex-col gap-2.5 mt-1">
+<button class="w-full h-11 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-button text-label-button font-medium flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">add_circle</span>
+        Pesan Menu Lainnya
+      </button>
+<button class="w-full h-11 rounded-lg bg-surface-container text-secondary hover:text-on-surface transition-colors font-body-sm text-body-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">room_service</span>
+        Panggil Pelayan ke Meja 07
+      </button>
+</div>
+</div>
+</div>
+<script>
+  function switchState(state) {
+    const tab1 = document.getElementById('tab-state-1');
+    const tab2 = document.getElementById('tab-state-2');
+    const view1 = document.getElementById('view-state-1');
+    const view2 = document.getElementById('view-state-2');
+
+    if (state === 1) {
+      tab1.className = "flex-1 py-2 px-2.5 rounded-lg font-body-sm text-body-sm font-semibold transition-all duration-200 bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center gap-1.5";
+      tab1.setAttribute('aria-selected', 'true');
+      tab2.className = "flex-1 py-2 px-2.5 rounded-lg font-body-sm text-body-sm font-medium transition-all duration-200 text-secondary hover:text-on-surface flex items-center justify-center gap-1.5";
+      tab2.setAttribute('aria-selected', 'false');
+
+      view1.classList.remove('hidden');
+      view2.classList.add('hidden');
+    } else {
+      tab2.className = "flex-1 py-2 px-2.5 rounded-lg font-body-sm text-body-sm font-semibold transition-all duration-200 bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center gap-1.5";
+      tab2.setAttribute('aria-selected', 'true');
+      tab1.className = "flex-1 py-2 px-2.5 rounded-lg font-body-sm text-body-sm font-medium transition-all duration-200 text-secondary hover:text-on-surface flex items-center justify-center gap-1.5";
+      tab1.setAttribute('aria-selected', 'false');
+
+      view2.classList.remove('hidden');
+      view1.classList.add('hidden');
+    }
+  }
+
+  function toggleAccordion() {
+    const content = document.getElementById('accordion-content');
+    const chevron = document.getElementById('accordion-chevron');
+    const trigger = document.getElementById('accordion-trigger');
+
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      chevron.classList.add('rotate-180');
+      trigger.setAttribute('aria-expanded', 'true');
+    } else {
+      content.classList.add('hidden');
+      chevron.classList.remove('rotate-180');
+      trigger.setAttribute('aria-expanded', 'false');
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(38,25,16,0.04)]" data-active-classes="text-primary font-label-button" style="background-color: #F6F0E6; border-top: 1px solid #E5DACB;"><div class="h-16 px-margin flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors" data-path="menu-katalog" href="#"><span class="material-symbols-outlined text-[22px]">local_cafe</span><span class="font-label-caps text-label-caps mt-0.5">Menu</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors" data-path="pesanan-aktif" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="font-label-caps text-label-caps mt-0.5">Pesanan</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors" data-path="panggil-pelayan" href="#"><span class="material-symbols-outlined text-[22px]">room_service</span><span class="font-label-caps text-label-caps mt-0.5">Bantuan</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-on-surface-variant transition-colors" data-path="info-outlet" href="#"><span class="material-symbols-outlined text-[22px]">storefront</span><span class="font-label-caps text-label-caps mt-0.5">Info</span></a></div></nav></body></html>

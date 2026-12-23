@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #f6f0e6;   /* latar halaman */
+  --color-card: #fffbf4;    /* kartu & input */
+  --color-line: #e5dacb;    /* garis pemisah */
+  --color-ink: #2b1d14;     /* teks utama (espresso) */
+  --color-muted: #7a6a5c;   /* teks sekunder */
+  --color-faint: #a89b8d;   /* menu habis */
+  --color-accent: #b4491f;  /* satu-satunya warna aksen */
+  --color-tile: #efe4d3;    /* placeholder foto */
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+}
+
+html { background: var(--color-cream); }
+body { background: var(--color-cream); color: var(--color-ink); font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+
+/* sembunyikan scrollbar untuk baris chip kategori */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* animasi bottom sheet */
+@keyframes sheet-up { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.animate-sheet { animation: sheet-up 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+.animate-fade { animation: fade-in 0.2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .animate-sheet, .animate-fade { animation: none; } }
+
+/* cetak stiker QR (A4, 4 stiker per lembar) */
+@media print {
+  @page { size: A4; margin: 10mm; }
+  html, body { background: #fff !important; }
+  .no-print { display: none !important; }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "mejaqr",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "create-admin": "tsx scripts/create-admin.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "test:ui": "tsx scripts/ui-test.tsx && tsx scripts/order-ui-test.tsx && tsx scripts/status-ui-test.tsx && tsx scripts/board-ui-test.tsx && tsx scripts/menu-admin-ui-test.tsx && tsx scripts/tables-ui-test.tsx",
+    "test:qr": "tsx scripts/qr-test.ts",
+    "backup": "tsx scripts/backup-db.ts",
+    "test:rls": "tsx scripts/rls-check.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "next": "16.4.6",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/pngjs": "^6.0.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "jsdom": "^31.2.0",
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
